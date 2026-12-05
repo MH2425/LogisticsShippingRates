@@ -1,56 +1,80 @@
-# Contributing to Logistic Shipping Rates
+## Simple Interest Calculator
 
-Thank you for your interest in contributing to **Logistic Shipping Rates**! We welcome contributions that help improve the project's functionality, reliability, documentation, and overall developer experience.
+A simple Bash-based calculator that computes simple interest based on user-provided values.
 
-Before submitting a contribution, please review the following guidelines.
+### Features
 
-## 1. Code Style and Standards
+- Accepts the principal amount from the user.
+- Accepts the annual rate of interest (percentage).
+- Accepts the investment or loan duration in years.
+- Calculates simple interest using the standard formula.
+- Displays the calculated interest and total amount.
 
-- Follow the existing coding conventions and project structure.
-- Write clean, readable, and maintainable code.
-- Use meaningful names for variables, functions, and classes.
-- Avoid unnecessary complexity and duplicated logic.
-- Keep changes focused and consistent with the project's architecture.
+### Formula
 
-## 2. Documentation
+Simple interest is calculated using:
 
-- Provide clear documentation for new features and significant changes.
-- Update existing documentation whenever functionality or behavior changes.
-- Include relevant code examples and usage instructions where appropriate.
-- Document configuration requirements, dependencies, and potential limitations.
+\[
+SI = \frac{P \times R \times T}{100}
+\]
 
-## 3. Testing and Quality Assurance
+Where:
+- **P**: Principal amount
+- **R**: Annual rate of interest (%)
+- **T**: Time period (years)
 
-- Test your changes thoroughly before submitting a pull request.
-- Add or update unit tests and integration tests when applicable.
-- Ensure existing tests continue to pass.
-- Verify that your changes do not introduce regressions or unexpected behavior.
+Total amount:
 
-## 4. Issue Tracking
+\[
+A = P + SI
+\]
 
-- Check the project's Issue Tracker before starting new work.
-- Look for existing issues related to your proposed changes to avoid duplication.
-- For significant changes, consider opening an issue first to discuss the proposed approach.
-- Clearly describe bugs, feature requests, and reproduction steps when reporting issues.
+### Usage
 
-## 5. Pull Request and Code Review
+1. Clone the repository:
 
-- Create a separate branch for each feature or bug fix.
-- Use clear and descriptive commit messages.
-- Provide a detailed pull request description explaining what changed and why.
-- Link related issues whenever applicable.
-- Be responsive to feedback and make requested revisions during the review process.
+   ```bash
+   git clone https://github.com/MH2425/mcino-Introduction-to-Git-and-GitHub.git
+   ```
 
-All contributions are subject to review and approval by the project maintainers before being merged.
+2. Navigate to the project directory:
 
-## 6. Licensing
+   ```bash
+   cd mcino-Introduction-to-Git-and-GitHub
+   ```
 
-By submitting a contribution, you agree that your contributions will be licensed under the same license that governs this project, unless explicitly stated otherwise.
+3. Make the script executable:
 
-Ensure that any third-party code, libraries, or assets included in your contribution are compatible with the project's license.
+   ```bash
+   chmod +x simple-interest.sh
+   ```
 
----
+4. Run the calculator:
 
-We appreciate your time and effort in helping improve **Logistic Shipping Rates**. Every contribution, whether it's a bug fix, feature enhancement, documentation update, or suggestion, is valuable to the project.
+   ```bash
+   ./simple-interest.sh
+   ```
 
-**Thank you for contributing!**
+### Example
+
+```text
+===== Simple Interest Calculator =====
+Enter principal amount: 10000
+Enter rate of interest (%): 5
+Enter time period (years): 2
+
+--------------------------------------
+Principal:       10000
+Rate:            5%
+Time:            2 years
+Simple Interest: 1000.00
+Total Amount:    11000.00
+--------------------------------------
+```
+
+### Requirements
+
+- Bash shell
+- `bc` utility for decimal calculations
+
+**Note:** Make sure `bc` is installed on your system before running the script.
